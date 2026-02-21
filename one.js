@@ -1,7 +1,9 @@
-function add(a,b){
-return a+b
+function login(user, password) {
+  if (user == "admin" && password == "1234") {
+    return true;
+  }
+  return false;
 }
 
-var x = 10
-var y=20
-console.log(add(x,y))
+var isLoggedIn = login("admin", "1234")
+console.log(isLoggedIn)
